@@ -1,0 +1,4 @@
+test_id,scenario,reset,enable,input_a,input_b,expected_output,observed_output,result,evidence
+V01,Reset active,1,1,1,1,0,0,PASS,Software logic check; reset forces output low
+V02,"Enabled, both inputs high",0,1,1,1,1,1,PASS,Software logic check; all required conditions are true
+V03,Controller disabled,0,0,1,1,0,0,PASS,Software logic check; enable is low

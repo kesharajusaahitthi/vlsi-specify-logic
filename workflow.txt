@@ -1,0 +1,13 @@
+Task 1 — Original-to-output workflow
+1. Treat the internship practice CSV as synthetic training data; do not include confidential or production data.
+2. Read the input fields: reset, enable, input_a, input_b, expected_output.
+3. Apply the documented rule: output is low during active-high reset; otherwise output is the AND of enable, input_a, and input_b.
+4. Record the expected values in truth_table.csv.
+5. Run `python validate_logic.py` to check all truth-table rows.
+6. Review validation-results.csv and validation-log.txt for three named validation cases.
+7. Keep assumptions and limitations documented in README-report.md.
+
+Clock/reset assumptions
+- Clock: not modeled; this task is a combinational truth-table exercise.
+- Reset: assumed active-high; reset=1 forces output=0.
+- Inputs are binary 0/1; unknown/high-impedance values are outside this CSV truth-table check.
